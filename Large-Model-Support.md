@@ -181,3 +181,4 @@ PyTorch Python API (`torch.cuda`)
 * Add LMS control and tuning services (get/set-enabled, get/set-allocation-limit, get/set-size-threshold)
 * Add access to active memory statistic (get-current, get-max, reset)
 
+Unit Tests _[coming soon]_
