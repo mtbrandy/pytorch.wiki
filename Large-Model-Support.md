@@ -1,3 +1,13 @@
+**----- PyTorch Large Model Support has a new home -----**
+
+Please visit https://github.com/IBM/pytorch-large-model-support for the latest information on PyTorch LMS.
+
+This repository will no longer be updated.
+
+
+***
+
+
 ## Table of Contents
 
 * [Overview](#overview)
