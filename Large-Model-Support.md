@@ -1,9 +1,16 @@
+**----- Call for Feeback -----**
+
+A PyTorch LMS user recently opened an issue asking for community support to integrate LMS into an official version of PyTorch:
+
+https://github.com/pytorch/pytorch/issues/35633
+
+This is a good opportunity to gather any and all user testimonials and success stories to document the value of LMS in a public place.  Please feel free to share your support and any thoughts there in the conversation.
+
 **----- PyTorch Large Model Support has a new home -----**
 
 Please visit https://github.com/IBM/pytorch-large-model-support for the latest information on PyTorch LMS.
 
 This repository will no longer be updated.
-
 
 ***
 
