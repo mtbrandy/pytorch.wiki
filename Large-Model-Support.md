@@ -1,4 +1,4 @@
-**----- Call for Feeback -----**
+**----- Call for Feedback -----**
 
 A PyTorch LMS user recently opened an issue asking for community support to integrate LMS into an official version of PyTorch:
 
